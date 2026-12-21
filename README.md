@@ -60,6 +60,18 @@ I enjoy working across the stack — from backend logic and APIs to clean, respo
 - Exploring better software architecture, UI/UX, and full-stack development.
 - Turning ideas into reliable, real-world digital products.
 
+## > CONTRIBUTION_ACTIVITY
+
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yasin112225/Yasin112225/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yasin112225/Yasin112225/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Yasin112225/Yasin112225/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+
+</div>
+
 ## > SELECTED_REPOSITORIES
 
 A few repositories from my workspace:
